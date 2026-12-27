@@ -809,3 +809,80 @@ img {
     grid-template-columns: 1fr;
   }
 }
+
+/* Homepage responsive fixes */
+
+/* Adapt the homepage header and hero before they become cramped. */
+@media (max-width: 1200px) {
+  .site-header--home .container {
+    flex-wrap: wrap;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .site-header--home nav {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    gap: 12px 20px;
+  }
+
+  .site-header--home .nav-links li {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .site-header--home .nav-links a {
+    padding: 6px 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .site-header--home .nav-links .btn {
+    margin-left: 0;
+    padding: 10px 20px;
+  }
+
+  .hero-inner {
+    gap: 32px;
+  }
+
+  .hero-text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-media {
+    width: 50%;
+    max-width: 600px;
+    min-width: 0;
+  }
+}
+
+/* Stack the hero with its image above the text. */
+@media (max-width: 980px) {
+  .hero-inner {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .hero-media {
+    width: 100%;
+    max-width: 600px;
+    align-self: center;
+  }
+
+  .hero-text {
+    width: 100%;
+  }
+}
+
+/* Reuse the existing tablet breakpoint for the three cards. */
+@media (max-width: 768px) {
+  #playbook .playbook-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
